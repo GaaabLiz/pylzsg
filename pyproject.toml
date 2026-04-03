@@ -1,0 +1,33 @@
+[project]
+name = "pylzsg"
+version = "0.1.0"
+description = "CLI bridge project that exposes the legacy Typer commands from pylizlib as the pylzsg command."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pylizlib",
+    "typer>=0.24.1",
+]
+
+[project.scripts]
+pylzsg = "pylzsg.cli:main"
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pylzsg*"]
+
+[tool.uv.sources]
+pylizlib = { path = "../pyliz" }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
