@@ -20,9 +20,6 @@ build-backend = "setuptools.build_meta"
 where = ["."]
 include = ["pylzsg*"]
 
-[tool.uv.sources]
-pylizlib = { path = "../pyliz" }
-
 [dependency-groups]
 dev = [
     "pytest>=9.0.2",
