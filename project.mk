@@ -40,7 +40,7 @@
 # Name of the importable Python package – the directory that contains
 # __init__.py.  Must match the name declared in [project] > name in
 # pyproject.toml (with hyphens replaced by underscores if needed).
-PYTHON_MAIN_PACKAGE ?= myapp
+PYTHON_MAIN_PACKAGE ?= pylzsg
 
 
 # ==============================================================================
@@ -69,7 +69,7 @@ RELEASE_CHANGELOG_TARGET_BRANCH ?= main
 
 # Set to 1 to enable the Windows installer step in CI, or 0 to skip it.
 # When enabled, the workflow expects an Inno Setup script at INNO_SETUP_FILE.
-ENABLE_WINDOWS_INSTALLER ?= 0
+ENABLE_WINDOWS_INSTALLER ?= 1
 
 # Glob patterns for the files to attach to a GitHub Release as artefacts.
 # Separate multiple patterns with spaces.
@@ -90,7 +90,7 @@ CI_BUILD_WINDOWS ?= 1
 
 # Enable/disable automated publication to PyPI on version tags.
 # Keep this at 0 until PYPI_API_TOKEN is configured in repository secrets.
-CI_ENABLE_PYPI_PUBLISH ?= 0
+CI_ENABLE_PYPI_PUBLISH ?= 1
 
 # GitHub Actions environment name used by the PyPI publish workflow.
 CI_PYPI_ENVIRONMENT ?= pypi
