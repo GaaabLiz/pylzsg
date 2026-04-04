@@ -1,3 +1,21 @@
+## [0.0.4] - 2026-04-04
+
+### 🚀 Features
+
+- Update project.mk for pylzsg configuration and enable CI features
+- Add type hints and update dependencies in pyproject.toml
+
+### 💼 Other
+
+- V0.0.4
+
+### 🚜 Refactor
+
+- Clean up trailing whitespace in source files
+
+### ⚙️ Miscellaneous Tasks
+
+- Update changelog [skip ci]
 ## [0.0.3] - 2026-04-04
 
 ### 🚀 Features
