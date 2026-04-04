@@ -1,3 +1,16 @@
+## [0.0.7] - 2026-04-04
+
+### 💼 Other
+
+- V0.0.7
+
+### 🚜 Refactor
+
+- Improve code formatting and structure in cli.py and test_cli.py
+
+### ⚙️ Miscellaneous Tasks
+
+- Update changelog [skip ci]
 ## [0.0.6] - 2026-04-04
 
 ### 🚀 Features
