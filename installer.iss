@@ -4,7 +4,7 @@
 ; -----------------------------------------------------------------------------
 
 #define MyAppName "pylzsg"
-#define MyAppVersion "0.0.6"
+#define MyAppVersion "0.0.7"
 #define MyAppPublisher "Your Company"
 #define MyAppExe "dist\\pylzsg-windows.exe"
 #define MyAppExeName "pylzsg-windows.exe"
