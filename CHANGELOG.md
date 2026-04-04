@@ -1,3 +1,16 @@
+## [0.0.6] - 2026-04-04
+
+### 🚀 Features
+
+- Add Inno Setup script generation and update installer settings
+
+### 💼 Other
+
+- V0.0.6
+
+### ⚙️ Miscellaneous Tasks
+
+- Update changelog [skip ci]
 ## [0.0.5] - 2026-04-04
 
 ### 🚀 Features
