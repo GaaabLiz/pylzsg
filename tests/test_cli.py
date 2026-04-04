@@ -81,4 +81,3 @@ authors = [{name = "Alice", email = "alice@example.com"}]
     assert "name = 'demo'" in generated or 'name = "demo"' in generated
     assert "version = '1.2.3'" in generated or 'version = "1.2.3"' in generated
     assert "Alice" in generated
-

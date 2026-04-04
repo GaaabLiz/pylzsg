@@ -64,7 +64,9 @@ def exp_file_list(
 @app.command("iniDup")
 def ini_dup(
     input: Path = typer.Argument(..., help="Input path to scan"),
-    sections: bool = typer.Option(False, "--sections", help="Enable search for duplicate sections"),
+    sections: bool = typer.Option(
+        False, "--sections", help="Enable search for duplicate sections"
+    ),
     keys: bool = typer.Option(False, "--keys", help="Enable search for duplicate keys"),
 ) -> None:
     """Inspect INI files under a directory and print sections and keys."""
@@ -103,5 +105,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
-
