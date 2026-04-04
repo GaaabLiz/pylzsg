@@ -22,9 +22,12 @@ include = ["pylzsg*"]
 
 [dependency-groups]
 dev = [
-    "pytest>=9.0.2",
+    "mypy",
+    "pdoc",
+    "pytest",
+    "pytest-cov",
+    "ruff",
 ]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-

@@ -7,9 +7,9 @@ from pathlib import Path
 
 import typer
 
-from pylizlib.core.app.configini import CfgPath
-from pylizlib.core.app.pytoml import PyProjectToml
-from pylizlib.core.os.path import PathMatcher
+from pylizlib.core.app.configini import CfgPath  # type: ignore[import-untyped]
+from pylizlib.core.app.pytoml import PyProjectToml  # type: ignore[import-untyped]
+from pylizlib.core.os.path import PathMatcher  # type: ignore[import-untyped]
 
 app = typer.Typer(
     name="pylzsg",
