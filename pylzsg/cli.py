@@ -151,9 +151,7 @@ def gen_res_ids(
 
 @app.command("gen-css-py")
 def gen_css_py(
-    css_dir: Path = typer.Argument(
-        ..., help="Path della cartella CSS (deve esistere)"
-    ),
+    css_dir: Path = typer.Argument(..., help="Path della cartella CSS (deve esistere)"),
     py_file: Path = typer.Argument(
         ..., help="Path del file Python da generare (puo non esistere)"
     ),
@@ -164,7 +162,9 @@ def gen_css_py(
         typer.echo(f"Errore: la cartella '{css_dir}' non esiste.", err=True)
         raise typer.Exit(code=1)
 
-    typer.echo(f"Generazione file Python da CSS nella cartella '{css_dir}' in '{py_file}'")
+    typer.echo(
+        f"Generazione file Python da CSS nella cartella '{css_dir}' in '{py_file}'"
+    )
     exec_gen_css_py(css_dir, py_file)
 
 

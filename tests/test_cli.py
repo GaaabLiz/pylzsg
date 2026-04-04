@@ -92,7 +92,13 @@ def test_gen_qrc_validates_resource_directories(tmp_path: Path) -> None:
 
     result = runner.invoke(
         app,
-        ["gen-qrc", "--qrc-path", str(qrc_path), "--res-dir", str(tmp_path / "missing")],
+        [
+            "gen-qrc",
+            "--qrc-path",
+            str(qrc_path),
+            "--res-dir",
+            str(tmp_path / "missing"),
+        ],
     )
 
     assert result.exit_code == 1
