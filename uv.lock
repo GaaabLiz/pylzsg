@@ -339,7 +339,7 @@ wheels = [
 [[package]]
 name = "pylizlib"
 version = "0.5.17"
-source = { directory = "../pyliz" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "exifread" },
     { name = "pillow" },
@@ -354,46 +354,14 @@ dependencies = [
     { name = "tqdm" },
     { name = "typer" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "exifread", specifier = ">=3.5.1" },
-    { name = "ffmpeg-python", marker = "extra == 'media'", specifier = ">=0.2.0" },
-    { name = "numpy", marker = "extra == 'media'", specifier = ">=2.3.3" },
-    { name = "opencv-python", marker = "extra == 'media'", specifier = ">=4.11.0.86" },
-    { name = "pillow", specifier = ">=12.0.0" },
-    { name = "pillow", marker = "extra == 'media'", specifier = ">=11.3.0" },
-    { name = "psutil", specifier = ">=7.1.0" },
-    { name = "pydantic", specifier = ">=2.12.3" },
-    { name = "pydantic", marker = "extra == 'media'", specifier = ">=2.11.9" },
-    { name = "pyside6", marker = "extra == 'qt'", specifier = ">=6.9.2" },
-    { name = "pyside6", marker = "extra == 'qtfw'", specifier = ">=6.9.2" },
-    { name = "pyside6-fluent-widgets", extras = ["full"], marker = "extra == 'qtfw'", specifier = ">=1.9.1" },
-    { name = "python-dotenv", specifier = ">=1.1.0" },
-    { name = "pywin32", marker = "sys_platform == 'win32'", specifier = ">=1.0" },
-    { name = "requests", specifier = ">=2.32.3" },
-    { name = "rich", specifier = ">=14.0.0" },
-    { name = "ruff", specifier = ">=0.14.0" },
-    { name = "sd-parsers", specifier = ">=0.6" },
-    { name = "sd-parsers", marker = "extra == 'media'", specifier = ">=0.6" },
-    { name = "tqdm", specifier = ">=4.67.1" },
-    { name = "typer", specifier = ">=0.15.2" },
-]
-provides-extras = ["qt", "media", "qtfw"]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "git-cliff", specifier = ">=2.10.1" },
-    { name = "pdoc", specifier = ">=15.0.4" },
-    { name = "pyinstaller", specifier = ">=6.16.0" },
-    { name = "pytest", specifier = ">=8.4.2" },
-    { name = "ruff", specifier = ">=0.13.1" },
-    { name = "ty", specifier = ">=0.0.1a21" },
+sdist = { url = "https://files.pythonhosted.org/packages/7c/24/5d4265380e375d3643561ee99b1063771b4b410279ff6d5487d4aa519b3c/pylizlib-0.5.17.tar.gz", hash = "sha256:7fa664994c76319e2f75ac8c188dea2de84f4c70c8a1802f5c15ade751f6f781", size = 72968, upload-time = "2026-04-03T15:54:11.253Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e2/17/0eef83b9c443e5dab39fd87e63249240356176647d2beabe41ea66a7320f/pylizlib-0.5.17-py3-none-any.whl", hash = "sha256:d0aea5681ee74e54a3de4e9690f75a421437283f0f76f40ee07fe0fbf2f72cac", size = 95177, upload-time = "2026-04-03T15:54:09.949Z" },
 ]
 
 [[package]]
 name = "pylzsg"
-version = "0.0.2"
+version = "0.0.3"
 source = { editable = "." }
 dependencies = [
     { name = "pylizlib" },
@@ -407,7 +375,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "pylizlib", directory = "../pyliz" },
+    { name = "pylizlib" },
     { name = "typer", specifier = ">=0.24.1" },
 ]
 
