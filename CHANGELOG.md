@@ -1,0 +1,23 @@
+## [0.0.3] - 2026-04-04
+
+### 🚀 Features
+
+- Update pyproject.toml and add project.py for pylzsg CLI configuration
+
+### 💼 Other
+
+- V0.0.3
+## [0.0.2] - 2026-04-04
+
+### 🚀 Features
+
+- Project setup
+- Add initial project configuration files and .gitignore
+- Update .gitignore and add initial package files for pylzsg CLI application
+- Add CLI implementation and entry point for pylzsg package
+- Add CI and release workflows for automated testing and publishing
+- Add Makefile and project configuration for build automation
+
+### 💼 Other
+
+- V0.0.2
