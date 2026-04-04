@@ -1,3 +1,16 @@
+## [0.0.5] - 2026-04-04
+
+### 🚀 Features
+
+- Add commands for generating Qt resource files and CSS modules
+
+### 💼 Other
+
+- V0.0.5
+
+### ⚙️ Miscellaneous Tasks
+
+- Update changelog [skip ci]
 ## [0.0.4] - 2026-04-04
 
 ### 🚀 Features
